@@ -63,6 +63,28 @@ Meu nome é **Alisson Dias** e sou desenvolvedor de software, com experiência e
 
 ## 🚀 Projetos em Destaque
 
+### 🌿 LifeFlow AI
+
+Assistente pessoal que integra Gmail, Google Calendar, tarefas e documentos. Ao receber o pedido “Planeje meu dia”, o LifeFlow cruza prazos de e-mails, tarefas abertas e horários disponíveis para sugerir uma agenda.
+
+**Funcionalidades:**
+- Sincronização incremental de e-mails e acompanhamento de pendências.
+- Planejamento diário com base nas preferências do usuário e nos compromissos da agenda.
+- Classificação local de intenções em português para consultas sem envio de dados ao Gemini.
+- Busca semântica e geração de respostas com referências aos documentos usando RAG, quando o processamento privado está habilitado.
+- Orquestração de agentes especializados com LangGraph.
+- Revisão e aprovação antes do envio de e-mails ou de alterações no calendário.
+
+**Tecnologias:**
+
+Python, FastAPI, LangGraph, Google Gemini, TypeScript, NestJS, Next.js, React, Prisma, PostgreSQL, pgvector, OAuth 2.0 e Docker Compose.
+
+🔗 **Repositório:**
+
+[LifeFlow AI](https://github.com/AlissonDiaspi/lifeflow-ai)
+
+---
+
 ### 🛡️ FraudShield AI
 
 Sistema full stack de Machine Learning para detecção de transações financeiras potencialmente fraudulentas, integrando modelagem preditiva, MLOps, backend, observabilidade e interface web.
